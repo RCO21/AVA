@@ -1,0 +1,23 @@
+{
+  "itemGroup.avatarmod": "Avatar Mod",
+  "block.avatarmod.example_block": "Example Block",
+  "item.avatarmod.example_item": "Example Item",  
+
+  "block.avatarmod.purple_rosewood_block": "Purple Rosewood Log",
+  "block.avatarmod.purple_rosewood_plank": "Purple Rosewood Planks",
+  "item.avatarmod.ostrichfeather": "Ostrich Horse Feather",
+  "item.avatarmod.ostrich_horse_meat": "Ostrich Horse Meat",
+  "item.avatarmod.ostrich_horse_meat_cooked": "Cooked Ostrich Horse Meat",
+  "item.avatarmod.meteorite": "Meteorite",
+  "item.avatarmod.meteorite_ingot": "Meteorite Ingot",
+  "item.avatarmod.meteorite_sword": "Meteorite Sword",
+  "item.avatarmod.golden_coin": "Golden Coin",
+  "entity.avatarmod.ostrich_horse": "Ostrich Horse",
+  "avatarmod.configuration.title": "Avatar_mod Configs",
+  "avatarmod.configuration.section.avatarmod.common.toml": "Avatar_mod Configs",
+  "avatarmod.configuration.section.avatarmod.common.toml.title": "Avatar_mod Configs",
+  "avatarmod.configuration.items": "Item List",
+  "avatarmod.configuration.logDirtBlock": "Log Dirt Block",
+  "avatarmod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "avatarmod.configuration.magicNumber": "Magic Number"
+}
